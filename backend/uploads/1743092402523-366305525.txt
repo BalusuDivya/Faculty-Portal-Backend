@@ -1,0 +1,74 @@
+css
+
+body{
+    background-color:aqua;
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.text{
+    color:rgb(182, 245, 182);
+    font-size: 30px;
+    text-align:left;
+}
+
+.text:hover {
+    color:white; 
+    text-decoration: none;
+    font-size:30px; 
+}
+
+.navbar {
+    color:white;
+    font-size: 30px;
+    background-color:rgb(74, 143, 74);
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding:20px;
+    box-shadow:5px 5px 10px white;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+}
+
+.navbar ul li {
+    margin: 20px;
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-menu li a:hover {
+    color:white; 
+    text-decoration: none;
+    font-size:40px; 
+}
+
+
+@media (max-width: 680px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .navbar ul li {
+        margin: 10px;
+    }
+  
+    
+}
